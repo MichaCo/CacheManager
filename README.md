@@ -27,6 +27,11 @@ Master | [![Build Status](https://dev.azure.com/michaco/CacheManager/_apis/build
 | [CacheManager.StackExchange.Redis][Redis.nuget] | 4.7.2 | 2.0 | net8.0 |
 | [CacheManager.SystemRuntimeCaching][SystemRuntimeCaching.nuget]  | 4.7.2 | 2.0 | net8.0 |
 
+## Third-Party Packages
+| Package Name | FullFramework | .NET Standard | Docs |
+| -------------- | :-------: | :-------: | -------------- |
+| [NCache.OSS.CacheManager.Core][NCache.nuget] | 4.7.2 | 2.0 | [Developer guide][NCache.docs] |
+
 ## Version 2.0 Breaking Changes
 
 * CacheManager.Microsoft.Extensions.Logging is not a separated package anymore. Logging is now part of the Core package.
@@ -86,6 +91,7 @@ See [benchmarks results](https://github.com/MichaCo/CacheManager/blob/dev/Benchm
     * **MemoryCache** (System.Runtime.Caching)
 	* **MemoryCache** based on Microsoft.Extensions.Caching.Memory
     * **Redis** using [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis)
+    * **NCache** using [NCache.OSS.CacheManager.Core](https://github.com/Alachisoft/NCache-Integrations/tree/main/CacheManager.Core)
 * **Serialization** can now be configured.
 Serialization is only needed in distributed caches. If no additional serialization package is installed and configured, Binary serialization will be used (if available)
 The following are the currently available serialization options:
@@ -127,6 +133,8 @@ OnGet, OnAdd, OnPut, OnRemove, OnClear, OnClearRegion
 [releases]: https://github.com/MichaCo/CacheManager/releases
 [Core.nuget]: https://www.nuget.org/packages/CacheManager.Core
 [Redis.nuget]: https://www.nuget.org/packages/CacheManager.StackExchange.Redis 
+[NCache.nuget]: https://www.nuget.org/packages/NCache.OSS.CacheManager.Core
+[NCache.docs]: https://www.alachisoft.com/resources/docs/ncache/prog-guide/ncache-as-cachemanager-provider.html?tabs=net
 [SystemRuntimeCaching.nuget]: https://www.nuget.org/packages/CacheManager.SystemRuntimeCaching
 [AppFabricCache.nuget]: https://www.nuget.org/packages/CacheManager.AppFabricCache
 [WindowsAzureCaching.nuget]: https://www.nuget.org/packages/CacheManager.WindowsAzureCaching
